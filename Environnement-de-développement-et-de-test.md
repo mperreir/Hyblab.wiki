@@ -9,12 +9,18 @@ Vous pourrez en effet utiliser les [fonctionnalités de partage](https://docs.c9
 
 *Note importante:* Compte tenu du nombre d'étudiants participant au Hyblab, la connexion internet est parfois assez capricieuse. L'utilisation de l'IDE de cloud9 peut donc poser des problèmes. Nous vous conseillons d'effectuer votre développement en local et le synchroniser via Github. Il est toujours cependant intéressant d'utiliser C9 pour mettre en ligne votre application web et la partager avec les autres membres de votre groupe et l'équipe d'encadrement.
 
+## Now
+*[Alternative à cloud9 pour l'hébergement]*
+
+[Now](https://zeit.co/now) est un outil de déploiement d'applications web nodejs simple et efficace. Sa version gratuite a quelques limitation, mais doit pouvoir être utilisée pour mettre en ligne des démos de votre travail lorsque vous serez en fin de phase de production.
+Cet outil se présente sous la forme d'un module nodejs qui une fois installé vous permet de deployer votre application web en un seul simple commande : `now`. C'est tout...
+
 ## Dépot GitHub
 *[Obligatoire]*
 
 Nous regrouperons tous les projets **finalisés** sur le dépot GitHub Hyblab de l'édition en cours. Nous vous demandons donc de stocker votre code sur GitHub en suivant la procédure décrite ci-dessous.
 
-Chaque équipe projet devra à minima se créer un compte GitHub (si ce n'est pas déjà fait). Vous devrez également lier votre environnement C9.io avec votre compte GitHub, ainsi vous pourrez facilement effectuer vos commit à partir de C9 (en ligne de commande) et déployer votre application pour la mettre en ligne afin de la partager avec votre équipe et votre média partenaire. Une alternative à l'utilisation de C9 est [Now](https://zeit.co/now).
+Chaque équipe projet devra à minima se créer un compte GitHub (si ce n'est pas déjà fait). Si vous utilisez C9, vous devrez également lier votre environnement C9.io avec votre compte GitHub, ainsi vous pourrez facilement effectuer vos commit à partir de C9 (en ligne de commande) et déployer votre application pour la mettre en ligne afin de la partager avec votre équipe et votre média partenaire. Une alternative à l'utilisation de C9 pour le déployement de la version de démo de votre projet est [Now](https://zeit.co/now).
 
 Une fois tout ceci mis en place, voici la marche à suivre:
 * A partir de votre compte, effectuez un *fork* du dépot [Hyblab2017](https://github.com/mperreir/HyblabDDJ2017).
