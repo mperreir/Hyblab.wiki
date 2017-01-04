@@ -6,15 +6,17 @@ LE protocole utilisé pour échanger des données entre serveur web et navigateu
 Documentation à consulter:
 - Un [tutoriel](http://mathieu-lemoine.developpez.com/tutoriels/web/http/) de Mathieu Lemoire sur HTTP.
 - D'autres explications sur le site [Comment ça marche](http://www.commentcamarche.net/contents/520-le-protocole-http).
+- Vos cours de 3ème année...
 
 ## AJAX
 *[Facultatif mais recommandé]*
 
-AJAX n'est par une technologie à part entière, mais 'juste' une façon d'échanger des données de manière asynchrone entre un client (navigateur) et un serveur afin de mettre à jour une page web sans la recharger entièrement. Pour comprendre AJAX, on a besoin de comprendre : Javascript, le protocole HTTP, le format XML (ou JSON).
+AJAX n'est pas une technologie à part entière, mais 'juste' une façon d'échanger des données de manière asynchrone entre un client (navigateur) et un serveur afin de mettre à jour une page web sans la recharger entièrement. Pour comprendre AJAX, on a besoin de comprendre : Javascript, le protocole HTTP, le format XML (ou JSON).
 
 Documentation à consulter:
-- Référence AJAX [W3Schools](http://www.w3schools.com/ajax).
-- Quelques précision sur la manière (simple) d'effectuer des [requêtes AJAX avec JQuery](http://www.w3schools.com/jquery/jquery_ajax_intro.asp).
+- Référence AJAX [MDN](https://developer.mozilla.org/fr/docs/AJAX).
+- Quelques précision sur la manière (simple) d'effectuer des [requêtes AJAX avec JQuery](http://api.jquery.com/jquery.ajax/).
+- Faire des requêtes asynchrone avec [D3js](https://github.com/d3/d3-request)
 - Cours AJAX [OpenClassRooms](http://openclassrooms.com/courses/ajax-et-l-echange-de-donnees-en-javascript/le-concept-d-ajax).
 
 
@@ -27,12 +29,13 @@ Si vous accédez à des données temps réel disponibles via un service web (ex:
 Documentation à consulter:
 - La page Wikipédia de [REST](http://fr.wikipedia.org/wiki/Representational_State_Transfer).
 - Une explication de [ce qu'est REST](http://www.croes.org/gerald/blog/qu-est-ce-que-rest/447/).
+- Votre cours de 3ème année...
 
 ## Formats de données (JSON, XML, CSV, etc.)
 
 Généralement votre serveur va devoir envoyer des données au navigateur par le biais d'un format de [sérialisation de données](http://fr.wikipedia.org/wiki/S%C3%A9rialisation). Ces données peuvent provenir d'une base de données hébergée par le serveur ou d'un fichier stocké dans son arborescence. Dans tous les cas il va falloir que votre code javascript coté client puisse transformer ces données en objets javacript qu'il saura manipuler. Ce 'décodage' des données est plus ou moins direct, en fonction du format initiale renvoyé par le serveur:
 * Les données JSON sont nativement supportés par les navigateurs récents via la commande `JSON.parse()`
-* Les données XML peuvent être manipulés simplement avec les opérateurs classique que propose JQuery pour le HTML
+* Les données XML peuvent être manipulés simplement avec les opérateurs classique que propose JQuery ou D3js pour le HTML
 * Il faudra passer par une libraire spécialisée  pour le [décodage du format CSV](http://papaparse.com/)
 * Il faudra passer par une libraire spécialisée  pour le [décodage du format XLS](https://github.com/SheetJS/js-xls)
 * Il faudra passer par une libraire spécialisée  pour le [décodage du format XLSX](https://github.com/SheetJS/js-xlsx)
@@ -48,7 +51,7 @@ Documentation à consulter:
 ## Intégration de votre page sur le site du média
 *[Important...]*
 
-Pour des raison techniques (tous les médias ne peuvent pas héberger du code nodejs coté serveur), vos application web seront hébergées sur les serveurs de Ouest Médialab. Les médias devront intégrer vos applications via l'utilisation une iFrame. Le problème, c'est que la page hébergée par le média n'aura pas connaissance de la taille de votre application web (qui sera affiché dans l'iFrame). Pour vous compliquer la tâche, il n'est pas possible (pour des raisons de sécurité) de récupérer la taille du contenu d'une iFrame à partir de la page qui la contient (si les deux contenus ne sont pas hébergés sous le même nom de domaine).
+Pour des raisons techniques (tous les médias ne peuvent pas héberger du code nodejs coté serveur), vos application web seront hébergées sur les serveurs de Ouest Médialab. Les médias devront intégrer vos applications via l'utilisation une iFrame. Le problème, c'est que la page hébergée par le média n'aura pas connaissance de la taille de votre application web (qui sera affiché dans l'iFrame). Pour vous compliquer la tâche, il n'est pas directement possible (pour des raisons de sécurité) de récupérer la taille du contenu d'une iFrame à partir de la page qui la contient (si les deux contenus ne sont pas hébergés sous le même nom de domaine).
 
 Il y a plusieurs solutions à ce petit problème:
 - N'afficher QUE votre contenu sur la page du média dédiée à votre projet. C'est le plus simple et le plus efficace.
@@ -56,7 +59,7 @@ Il y a plusieurs solutions à ce petit problème:
 - Utiliser des libraire tierces telles que [responsiveiframe](http://npr.github.io/responsiveiframe/), [iframe-resizer](http://npr.github.io/responsiveiframe/) ou [Pym.js](http://blog.apps.npr.org/pym.js/). Cela nécessitera un peu de javascript du coté de votre application web et de la page du média qui l'héberge.
 - Récupérer le code html de votre application web via une requète AJAX et l'injecter dans le site du média (peut poser quelques souci... à tester)
 
-A vous de voir ce qui est le plus adapté à votre page et votre média (qui est plus ou moins libre sur ses possibilité d’intégration). Un démo de certaines de ces solutions est présente sur le [dépot GitHub](https://github.com/mperreir/Hyblab2015/tree/master/Integration). Vous pouvez tester ces solutions [ici](http://rawgit.com/mperreir/Hyblab2015/master/Integration/index.html).
+A vous de voir ce qui est le plus adapté à votre page et votre média (qui est plus ou moins libre sur ses possibilités d’intégration). Une démo de certaines de ces solutions est présente sur le [dépot GitHub](https://github.com/mperreir/Hyblab2017/tree/master/Integration). Vous pouvez tester ces solutions [ici](http://rawgit.com/mperreir/Hyblab2017/master/Integration/index.html).
 
 ## Trucs à la mode
 
@@ -88,10 +91,12 @@ Attention de bien vérifier que ces scripts se comportent bien sur mobile !
 
 Un site web *[responsive](http://en.wikipedia.org/wiki/Responsive_web_design
 )* est un site dont le design s'adapte à la taille du périphérique sur lequel il est affiché. Vous trouverez plus d'explications [ici](http://www.alsacreations.com/article/lire/1615-cest-quoi-le-responsive-web-design.html).
-On a déjà cité [Bootstrap](http://getbootstrap.com/) comme une libraire capable de simplifier le développement de site web adaptatif, mais il existe bien sûr d'autres solutions comme [Adapt.js](http://adapt.960.gs/) (très léger), [Responsive](http://responsivebp.com) ou [Restive.js](http://restivejs.com/).
+On a déjà cité [Bootstrap](http://getbootstrap.com/) comme une libraire capable de simplifier le développement de site web adaptatif, mais il existe bien sûr d'autres solutions comme [Adapt.js](http://adapt.960.gs/) (très léger), [Responsive](http://responsivebp.com), [Foundation](http://foundation.zurb.com) ou [Restive.js](http://restivejs.com/).
+
+A partir de 2017, pour certains projets il est possible que l'on vous demande de créer un site "mobile first". Il s'agit d'un site responsive, qui est pensé avant tout pour la navigation mobile (mais qui fonctionne aussi sur de plus grand écrans, en adaptant seulement le design mobile d'origine). Pour réaliser ceci vous devrez utiliser un framework responsive tel que bootstrap.
 
 ### Intégration de vidéos et de son
 
-Si vous souhaitez intégrer des vidéos dans votre site, le plus évident est bien sûr d'intégrer une [video Youtube](https://developers.google.com/youtube/player_parameters?hl=fr). Mais vous pouvez également utiliser d'autres librairies telles que [Video.js](http://www.videojs.com/).
+Si vous souhaitez intégrer des vidéos dans votre site, le plus évident est bien sûr d'intégrer une [video Youtube](https://developers.google.com/youtube/player_parameters?hl=fr) ou autre plateforme d'hébergement de vidéos. C'est d'autant plus nécessaire si vous utilisez Now pour le déploiement de votre application puisque la version gratuite n'autorise qu'1 Mo par fichier. Mais vous pouvez également utiliser d'autres librairies telles que [Video.js](http://www.videojs.com/).
 
 Il est également possible de faire interagir votre site web avec le déroulement d'une vidéo ou une bande sonore. Par exemple déclencher des animations ou modifier le contenu d'une page web en fonction du temps. [Popcorn.js](http://popcornjs.org/) vous permet de faire ceci.
