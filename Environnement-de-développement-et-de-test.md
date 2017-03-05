@@ -12,7 +12,7 @@ Vous pourrez en effet utiliser les [fonctionnalités de partage](https://docs.c9
 ## Now
 *[Alternative à cloud9 pour l'hébergement]*
 
-[Now](https://zeit.co/now) est un outil de déploiement d'applications web nodejs simple et efficace. Sa version gratuite a quelques limitation, mais doit pouvoir être utilisée pour mettre en ligne des démos de votre travail lorsque vous serez en fin de phase de production.
+[Now](https://zeit.co/now) est un outil de déploiement d'applications web nodejs simple et efficace. Sa version gratuite a quelques limitations (20 *deploys* max par mois), mais doit pouvoir être utilisée pour mettre en ligne des démos de votre travail lorsque vous serez en fin de phase de production.
 Cet outil se présente sous la forme d'un module nodejs qui une fois installé vous permet de deployer votre application web en un seul simple commande : `now`. C'est tout...
 
 ## [Heroku](https://www.heroku.com), [Clever Cloud](clever-cloud.com), et autres solution PAAS
