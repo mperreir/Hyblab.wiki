@@ -38,7 +38,7 @@ SVG est un format de dessin vectoriel standardisé. L'utilisation de SVG est une
 Documentation à consulter:
 - Référence SVG [MDN](https://developer.mozilla.org/fr/docs/Web/SVG).
 - Quelques explications concernant les [animations SVG](http://tutorials.jenkov.com/svg/svg-animation.html).
-- [Snap.svg](http://snapsvg.io/) une Librarie javascript pour créer et animer facilement le SVG. Créée par le même auteur que [Raphael.js](http://raphaeljs.com/). 
+- [Snap.svg](http://snapsvg.io/) une Librarie javascript pour créer et animer facilement le SVG. Créée par le même auteur que [Raphael.js](http://dmitrybaranovskiy.github.io/raphael/). 
 - Il existe également de nombreuses autres librairies pour manipuler le SVG. Quelques exemples [ici](http://noeticforce.com/Javascript-libraries-for-svg-animation).
 
 ## JQuery
