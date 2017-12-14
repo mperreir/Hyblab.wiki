@@ -12,7 +12,7 @@
 * [Technologies coté serveur](Technologies%20coté%20serveur)
     * [Serveur web et scripting - NodeJs ](Technologies%20cot%C3%A9%20serveur#serveur-web-et-scripting---nodejs)
     * [Base de données](Technologies%20cot%C3%A9%20serveur#base-de-donn%C3%A9es)
-        * [MongoDb](Technologies%20cot%C3%A9%20serveur#mongodb)
+        * [SQLite](Technologies-coté-serveur#sqlite)
         * [Les autres SGBD](Technologies%20cot%C3%A9%20serveur#les-autres-sgbd)
     * [Framework pour applications web - Express.js ](Technologies%20cot%C3%A9%20serveur#framework-pour-applications-web---expressjs)
 * [Technologies coté client](Technologies%20cot%C3%A9%20client)
