@@ -24,7 +24,8 @@ Pour le développement, nous conseillons le développement en local (chacun sync
 
 Plus de détails bientôt, mais la solution mise en place est basée sur [StrongLoop Process Manager](http://strong-pm.io), un gestionnaire de processus nodejs qui permet de déployer simplement des applications nodejs sur un serveur et de gérer leur état (démarrées, arrêtées, etc.)
 
-## Cloud9 (théoriquement obsolète pour le Hyblab 2018)
+## Cloud9
+(théoriquement non nécessaire pour le Hyblab 2018)
 *[IDE / Machine virtuelle possibles]*
 
 [Cloud9](https://c9.io) propose à la fois un environnement de développement en ligne (dans le cloud) et une machine virtuelle pour pouvoir faire tourner le code produit. Nous allons pouvoir nous en servir pour faire tourner nos application durant les phases de développement et de test. C'est également un bon outil de codage collaboratif !
@@ -36,11 +37,13 @@ Vous pourrez en effet utiliser les [fonctionnalités de partage](https://docs.c9
 *Note importante:* Compte tenu du nombre d'étudiants participant au Hyblab, la connexion internet est parfois assez capricieuse. L'utilisation de l'IDE de cloud9 peut donc poser des problèmes. Nous vous conseillons d'effectuer votre développement en local et le synchroniser via Github. Il est toujours cependant intéressant d'utiliser C9 pour mettre en ligne votre application web et la partager avec les autres membres de votre groupe et l'équipe d'encadrement.
 
 ## Now
+(théoriquement non nécessaire pour le Hyblab 2018)
 *[Alternative à cloud9 pour l'hébergement, mais limitée]*
 
 [Now](https://zeit.co/now) est un outil de déploiement d'applications web nodejs simple et efficace. Sa version gratuite a quelques limitations (20 *deploys* max par mois), mais doit pouvoir être utilisée pour mettre en ligne des démos de votre travail lorsque vous serez en fin de phase de production.
 Cet outil se présente sous la forme d'un module nodejs qui une fois installé vous permet de deployer votre application web en un seul simple commande : `now`. C'est tout...
 
 ## [Heroku](https://www.heroku.com), [Clever Cloud](http://clever-cloud.com), et autres solution PAAS
+(théoriquement non nécessaire pour le Hyblab 2018)
 
 Heroku a une version gratuite, Clever Cloud (nantais !) donne assez de crédits à la création de compte pour se débrouiller un certain temps. Comme `now`, très facile de mettre en ligne son projet. Il suffit de faire un `git push`.
