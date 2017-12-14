@@ -16,18 +16,17 @@ Cette plateforme peut être étendue à l'aide de nombreux modules additionnels 
 
 Généralement la taille des données manipulées dans les Hyblab est modeste. Il n'est donc souvent pas nécessaire d'utiliser une base de données. Cependant, si c'est le cas, voici quelques pistes.
 
-### MongoDb 
-Base de données orientée document (NoSQL), stockant en particulier des paires clé / valeur (à la JSON)
+### [SQlite](https://www.sqlite.org) 
+Base de données relationnelle qui a la particularité de ne pas nécessiter de serveur de base de données
 
 Documentation et outils à consulter:
-- [La doc officielle de mongo DB](http://docs.mongodb.org).
-- [MongoDB avec cloud9](https://docs.c9.io/setting_up_mongodb.html).
-- [Driver pour utiliser mongoDB avec NodeJS](https://github.com/mongodb/node-mongodb-native). S'installe aussi avec npm.
+- [La doc officielle SQLite](https://www.sqlite.org/docs.html).
+- [Un tutoriel d'utilisation de SQLite avec NodeJS](http://www.sqlitetutorial.net/sqlite-nodejs/)
 
 ### Les autres SGBD
 
-Il existe bien entendu de nombreux moteurs de base de données utilisables avec NodeJS (et c9.io) : [MySQL](http://www.mysql.fr/), etc.
-Dans le cadre des projets Hyblab on n'utilisera que MongoDb, MySQL ou PostgreSQL (pour faciliter l'intégration de vos applications web chez l'hébergeur de Ouest Médialab). N'hésitez pas à consulter la documentation de C9 concernant [l'intégration de MySQL](https://docs.c9.io/setting_up_mysql.html) dans vos projets.
+Il existe bien entendu de nombreux moteurs de base de données utilisables avec NodeJS : [MySQL](http://www.mysql.fr/), etc.
+Dans le cadre des projets Hyblab on ne pourra utiliser que MongoDb, MySQL ou PostgreSQL (pour faciliter l'intégration de vos applications web chez l'hébergeur de Ouest Médialab). Il est cependant impératif de nous consulter avec d'utiliser un SGBD autre que SQLite dans votre projet afin que nous puissions garantir qu'il pourra être hébergé correctement.
 
 **Attention**, si vous utilisez [Now](https://zeit.co/now#) pour le déploiement de votre application web, il n'est pas possible d'utiliser une base de données (ou il faut l'héberger autre part).
 
