@@ -20,9 +20,9 @@ Cette année, si tout va bien, nous disposerons d'un serveur de test vous permet
 Pour le développement, nous conseillons le développement en local (chacun synchronise son code via GitHub) avec un envoi régulier de votre projet sur le serveur de développement Hyblab.
 
 ## Serveur de développement Hyblab
-*[Solution obligatoire à partir de 2018 (sauf contre ordre)]*
+*[Solution obligatoire à partir de 2018]*
 
-Plus de détails bientôt, mais la solution mise en place est basée sur [StrongLoop Process Manager](http://strong-pm.io), un gestionnaire de processus nodejs qui permet de déployer simplement des applications nodejs sur un serveur et de gérer leur état (démarrées, arrêtées, etc.)
+Pour des raisons de confidentialité (adresse du serveur, mots de passe initiaux, etc. le guide d'utilisation de ce serveur est disponible uniquement sur Madoc), mais la solution mise en place est basée sur [PM2](http://pm2.keymetrics.io), un gestionnaire de processus nodejs qui permet de manager simplement des applications nodejs sur un serveur et de gérer leur état (démarrées, arrêtées, etc.)
 
 ## Cloud9
 (théoriquement non nécessaire pour le Hyblab 2018)
