@@ -38,7 +38,7 @@ D3js n'est absolument pas la seule librairie de visualisation de données exista
 - [ProcessingJs](http://processingjs.org/) est une implémentation d'un langage de programmation visuelle nommé... Processing. Vous écrivez votre code avec Processing (langage très très proche de java) et ProcessingJS se charge de la faire fonctionner dans le navigateur. Il faudra tout de même faire un peu de javascript pour fournr des données à processing (plus de détails [ici](http://processingjs.org/articles/PomaxGuide.html)).
 - [Vega](http://trifacta.github.io/vega/) est également une librairie intéressante, basée sur une approche déclarative des data-visualisations.
 - Un catalogues d'[outils pour la data-visualisation](http://selection.datavisualization.ch/) (avec ou sans code).
-- Une [analyse comparative](http://www.miseajournalisme.com/les-20-meilleurs-outils-de-datavisualisation-au-banc-dessai-409/) de quelques outils.
+- Une grande [collection d'outils avec ou sans code](http://www.miseajournalisme.com/les-20-meilleurs-outils-de-datavisualisation-au-banc-dessai-409/). Pas que des librairies de data-visualisation, mais plein de choses intéressantes.
 - Une autre [analyse comparative](http://en.wikipedia.org/wiki/Comparison_of_JavaScript_charting_frameworks) un peu plus exhaustive sur Wikipedia.
 
 ## Les données
