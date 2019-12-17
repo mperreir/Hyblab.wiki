@@ -16,9 +16,9 @@
     * [HTML](Technologies%20cot%C3%A9%20client#html)
     * [CSS](Technologies%20cot%C3%A9%20client#css)
     * [Javascript](Technologies%20cot%C3%A9%20client#javascript)
-    * [SVG](Technologies%20cot%C3%A9%20client#svg)
-    * [JQuery](Technologies%20cot%C3%A9%20client#jquery)
-    * [Bootstrap](Technologies%20cot%C3%A9%20client#bootstrap)
+    
+* [Aller plus loin coté client](Aller plus loin coté client)
+
 * [Autres technologies](Autres%20technologies)
     * [HTTP](Autres%20technologies#http)
     * [AJAX](Autres%20technologies#ajax)
