@@ -1,4 +1,6 @@
-Le but du jeu du Hyblab est de faire du data-journalisme. Mais encore faut-il savoir ce que c'est ;-). Voici donc quelques ressources générales concernant cette étrange pratique hybride : 
+Jusqu'à l'édition 2019, but du jeu du Hyblab est de faire du data-journalisme. On trouve donc dans ce wiki un grande section (celle-ci) dédiée à ce sujet. Depuis 2020, le datajournalisme n'est plus au centre du Hyblab puisque nous traitons de manière plus large de récit interactif. Ceci dit, votre récit interactif peut intégrer des visualisations de données et être basée sur des données chiffrées. Les outils présentés ci-dessous peuvent donc encore vous être d'une aide précieuse.
+
+Voici donc quelques ressources générales concernant le journalisme de données : 
 - Des explications et ressources intéressantes sur [le site du Hyblab](http://datajournalisme2014.hyblab.fr/datajournalisme/)
 - La [page Wikipedia](http://fr.wikipedia.org/wiki/Journalisme_de_donn%C3%A9es) dédiée au data-journalisme.
 - Une [présentation instructive](http://cfj.oeildupirate.com/jan-2012/) de Pierre Romera.
@@ -35,7 +37,7 @@ Documentation et tutoriels à consulter:
 #### Autres outils
 
 D3js n'est absolument pas la seule librairie de visualisation de données existante. Selon ce que vous souhaitez faire, il peut être plus simple et rapide d'utiliser des librairies plus spécialisées. Vous pourrez trouver des informations sur d'autres outils de data-visualisation (avec ou sans code) ici : 
-- [ProcessingJs](http://processingjs.org/) est une implémentation d'un langage de programmation visuelle nommé... Processing. Vous écrivez votre code avec Processing (langage très très proche de java) et ProcessingJS se charge de la faire fonctionner dans le navigateur. Il faudra tout de même faire un peu de javascript pour fournr des données à processing (plus de détails [ici](http://processingjs.org/articles/PomaxGuide.html)).
+- [ProcessingJs](http://processingjs.org/) est une implémentation d'un langage de programmation visuelle nommé... Processing. Vous écrivez votre code avec Processing (langage très très proche de java) et ProcessingJS se charge de la faire fonctionner dans le navigateur. Il faudra tout de même faire un peu de javascript pour fournir des données à processing (plus de détails [ici](http://processingjs.org/articles/PomaxGuide.html)). On peut maintenant également utiliser [p5js](Aller-plus-loin-coté-client#p5js)...
 - [Vega](http://trifacta.github.io/vega/) est également une librairie intéressante, basée sur une approche déclarative des data-visualisations.
 - Un catalogues d'[outils pour la data-visualisation](http://selection.datavisualization.ch/) (avec ou sans code).
 - Une grande [collection d'outils avec ou sans code](https://keshif.me/demo/VisTools). Pas que des librairies de data-visualisation, mais plein de choses intéressantes.
@@ -43,7 +45,7 @@ D3js n'est absolument pas la seule librairie de visualisation de données exista
 
 ## Les données
 
-Pour faire du data-journalisme, il faut des données... 
+Pour faire du data-journalisme, il faut des données... A l'époque du Hyblab data-journalisme, le but du jeu était de travailler à partir de données brutes. Les informations ci-après concernent ce cas de figure qui théoriquement ne devrait (quasi) plus vous concernent pour le Hyblab récits interactifs.
 
 ### Récupération
 
@@ -95,7 +97,7 @@ Généralement, les données fournies par votre média ou récoltées directemen
 
 Une fois les données préparées vous aurez certainement à les *filtrer* en temps réel. Pour cela vous pouvez effectuer des requêtes sur une base de données sur le serveur. Vous pouvez également utiliser une mini base de données directement dans votre navigateur par exemple grâce à [TaffyDB](http://www.taffydb.com/). Il existe néanmoins de nombreuses [autres solutions](http://orangevolt.blogspot.fr/2012/12/8-ways-to-query-json-structures.html).
 
-### Cas particulier 1: données géographiques
+### Cas particulier : données géographiques
 
 #### Ou trouver des données géographiques et comment les transformer?
 
@@ -116,7 +118,3 @@ Ce sont principalement des librairies Javascript. Ces outils travaillent génér
 - [Openlayers](http://openlayers.org/) est également une libraire javascript de création / manipulation de cartes.
 - [JVectormap](http://jvectormap.com) permet une manipulation très simple des cartes en SVG + javascript et fournit un bon nombre de fonds de carte pour le monde, les pays, les départements français, etc.
 - Vous trouverez également [ici](http://techslides.com/50-javascript-libraries-and-plugins-for-maps) une liste de nombreux outils javascript dédiés à la cartographie.
-
-### Cas particulier 2: les données textuelles "brutes"
-
-TODO
