@@ -19,6 +19,14 @@
     * [Javascript](Technologies%20cot%C3%A9%20client#javascript)
     
 * [Aller plus loin coté client](Aller-plus-loin-coté-client)
+    * [p5.js](https://github.com/mperreir/Hyblab/wiki/Aller-plus-loin-coté-client#p5js)
+    * [d3js](https://github.com/mperreir/Hyblab/wiki/Aller-plus-loin-coté-client#d3js)
+    * [SVG](https://github.com/mperreir/Hyblab/wiki/Aller-plus-loin-coté-client#svg)
+    * [Canvas](https://github.com/mperreir/Hyblab/wiki/Aller-plus-loin-coté-client#html5-canvas)
+    * [WebGL](https://github.com/mperreir/Hyblab/wiki/Aller-plus-loin-coté-client#webgl)
+    * [Animations After Effets](https://github.com/mperreir/Hyblab/wiki/Aller-plus-loin-coté-client#animations-after-effects)
+    * [Autres](https://github.com/mperreir/Hyblab/wiki/Aller-plus-loin-coté-client#autres-outils-potentiellement-utiles)
+
 
 * [Autres technologies](Autres%20technologies)
     * [HTTP](Autres%20technologies#http)
