@@ -40,11 +40,13 @@ Documentation à consulter:
 - Quelques explications concernant les [animations SVG](http://tutorials.jenkov.com/svg/svg-animation.html).
 - [Snap.svg](http://snapsvg.io/) une Librarie javascript pour créer et animer facilement le SVG. Créée par le même auteur que [Raphael.js](http://dmitrybaranovskiy.github.io/raphael/). 
 - Il existe également de nombreuses autres librairies pour manipuler le SVG. Quelques exemples [ici](http://noeticforce.com/Javascript-libraries-for-svg-animation).
+- Encore d'autres librairies très utiles :  [AnimJS](https://animejs.com) et [Greensock](https://greensock.com)
+
 
 ## JQuery
 *[Facultatif]*
 
-JQuery est une libraire Javascript dont le but est de simplifier les développements dans ce langage. En particulier, JQuery simplifie le parcours du DOM (i.e la structure de la page web) en permettant d'utiliser les même sélecteurs que ceux disponibles en CSS. Elle possède également de nombreux plugins permettant d'étendre ses fonctionnalités.
+JQuery est une libraire Javascript dont le but est de simplifier les développements dans ce langage. En particulier, JQuery simplifie le parcours du DOM (i.e la structure de la page web) en permettant d'utiliser les même sélecteurs que ceux disponibles en CSS. Elle possède également de nombreux plugins permettant d'étendre ses fonctionnalités. A noter cependant qu'avec HTML5 et tous les outils javascript associés, l'utilisation de JQuery n'est généralement plus nécessaire.
 
 Documentation à consulter:
 - Référence JQuery [Officielle](http://api.jquery.com).
