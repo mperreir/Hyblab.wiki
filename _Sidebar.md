@@ -17,7 +17,7 @@
     * [CSS](Technologies%20cot%C3%A9%20client#css)
     * [Javascript](Technologies%20cot%C3%A9%20client#javascript)
     
-* [Aller plus loin coté client](Aller plus loin coté client)
+* [Aller plus loin coté client](Aller-plus-loin-coté-client)
 
 * [Autres technologies](Autres%20technologies)
     * [HTTP](Autres%20technologies#http)
