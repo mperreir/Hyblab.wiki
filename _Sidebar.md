@@ -12,7 +12,7 @@
         * [SQLite](Technologies-coté-serveur#sqlite)
         * [Les autres SGBD](Technologies%20cot%C3%A9%20serveur#les-autres-sgbd)
     * [Framework pour applications web - Express.js ](Technologies%20cot%C3%A9%20serveur#framework-pour-applications-web---expressjs)
-* [Technologies coté client](Technologies%20cot%C3%A9%20client)
+* [Technologies (de base) coté client](Technologies%20cot%C3%A9%20client)
     * [HTML](Technologies%20cot%C3%A9%20client#html)
     * [CSS](Technologies%20cot%C3%A9%20client#css)
     * [Javascript](Technologies%20cot%C3%A9%20client#javascript)
