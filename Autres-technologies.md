@@ -54,7 +54,7 @@ Documentation à consulter:
 Pour des raisons techniques (tous les médias ne peuvent pas héberger du code nodejs coté serveur), vos application web seront hébergées sur les serveurs de Ouest Médialab. Les médias devront intégrer vos applications via l'utilisation une iFrame. Le problème, c'est que la page hébergée par le média n'aura pas connaissance de la taille de votre application web (qui sera affiché dans l'iFrame). Pour vous compliquer la tâche, il n'est pas directement possible (pour des raisons de sécurité) de récupérer la taille du contenu d'une iFrame à partir de la page qui la contient (si les deux contenus ne sont pas hébergés sous le même nom de domaine).
 
 Il y a plusieurs solutions à ce petit problème:
-- N'afficher QUE votre contenu sur la page du média dédiée à votre projet. C'est le plus simple et le plus efficace.
+- N'afficher QUE votre contenu sur la page du média dédiée à votre projet. C'est le plus simple et le plus efficace. **On conseil donc à votre porteur de projet d'intégrer un lien vers votre contenu sur le serveur du Hyblab**.
 - Plutot que d'utiliser une simple iFrame, intégrer votre application web dans une 'box', par exemple [lightcase](http://cornel.bopp-art.com/lightcase/) ou [venobox](http://lab.veno.it/venobox/) (plugin jQuery).
 - Utiliser des libraire tierces telles que [responsiveiframe](http://npr.github.io/responsiveiframe/), [iframe-resizer](http://npr.github.io/responsiveiframe/) ou [Pym.js](http://blog.apps.npr.org/pym.js/). Cela nécessitera un peu de javascript du coté de votre application web et de la page du média qui l'héberge.
 - Récupérer le code html de votre application web via une requète AJAX et l'injecter dans le site du média (peut poser quelques souci... à tester)
@@ -93,10 +93,14 @@ Un site web *[responsive](http://en.wikipedia.org/wiki/Responsive_web_design
 )* est un site dont le design s'adapte à la taille du périphérique sur lequel il est affiché. Vous trouverez plus d'explications [ici](http://www.alsacreations.com/article/lire/1615-cest-quoi-le-responsive-web-design.html).
 On a déjà cité [Bootstrap](http://getbootstrap.com/) comme une libraire capable de simplifier le développement de site web adaptatif, mais il existe bien sûr d'autres solutions comme [Adapt.js](http://adapt.960.gs/) (très léger), [Responsive](http://responsivebp.com), [Foundation](http://foundation.zurb.com) ou [Restive.js](http://restivejs.com/).
 
-A partir de 2017, pour certains projets il est possible que l'on vous demande de créer un site "mobile first". Il s'agit d'un site responsive, qui est pensé avant tout pour la navigation mobile (mais qui fonctionne aussi sur de plus grand écrans, en adaptant seulement le design mobile d'origine). Pour réaliser ceci vous devrez utiliser un framework responsive tel que bootstrap.
+Pour certains projets il est possible que l'on vous demande de créer un site "mobile first". Il s'agit d'un site responsive, qui est pensé avant tout pour la navigation mobile (mais qui fonctionne aussi sur de plus grand écrans, en adaptant seulement le design mobile d'origine). 
+
+**Dans tous les cas, un moyen simple de créer un site web responsive 'a minima' est de n'utiliser que des unités relative a la taille du viewport pour tous vos éléments graphiques (vw et vh).**
 
 ### Intégration de vidéos et de son
 
-Si vous souhaitez intégrer des vidéos dans votre site, le plus évident est bien sûr d'intégrer une [video Youtube](https://developers.google.com/youtube/player_parameters?hl=fr) ou autre plateforme d'hébergement de vidéos. C'est d'autant plus nécessaire si vous utilisez Now pour le déploiement de votre application puisque la version gratuite n'autorise qu'1 Mo par fichier. Mais vous pouvez également utiliser d'autres librairies telles que [Video.js](http://www.videojs.com/).
+Si vous souhaitez intégrer des vidéos dans votre site, le plus évident est bien sûr d'intégrer une [video Youtube](https://developers.google.com/youtube/player_parameters?hl=fr) ou autre plateforme d'hébergement de vidéos. C'est d'autant plus nécessaire que l'hébergement github limite la taille des fichiers à 100Mo (sauf utilisation d'un outil particulier pour les gros fichiers). Mais vous pouvez également utiliser d'autres librairies telles que [Video.js](http://www.videojs.com/).
 
-Il est également possible de faire interagir votre site web avec le déroulement d'une vidéo ou une bande sonore. Par exemple déclencher des animations ou modifier le contenu d'une page web en fonction du temps. [Popcorn.js](http://popcornjs.org/) vous permet de faire ceci.
+Pensez également à la taille des données à télécharger. De trop long temps de chargement sont mauvais poru l'expérience utilisateur. En particulier, si votre vidéo est un motion design, alors envisagez de la convertir en SVG animé ou d'utiliser Lottie et BodyMovin (cf. [Animations After Effects](Aller-plus-loin-coté-client#animations-after-effects)
+
+Il est également possible de faire interagir votre site web avec le déroulement d'une vidéo ou une bande sonore. Par exemple déclencher des animations ou modifier le contenu d'une page web en fonction du temps. [Popcorn.js](https://github.com/menismu/popcorn-js) vous permet de faire ceci.
