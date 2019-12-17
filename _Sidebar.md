@@ -40,6 +40,9 @@
         * [Animations CSS](Autres%20technologies#animations-css)
         * [Site web responsive ou adaptive](Autres%20technologies#site-web-responsive-ou-adaptive)
         * [Intégration de vidéos et de son](Autres%20technologies#int%C3%A9gration-de-vid%C3%A9os-et-de-son)
+
+* [Narration interactive](Narration-interactive)
+
 * [Data journalisme](Data%20journalisme)
     * [Data-visualisation ?](Data%20journalisme#data-visualisation-)
         * [D'un point de vue théorique](Data%20journalisme#dun-point-de-vue-th%C3%A9orique)
