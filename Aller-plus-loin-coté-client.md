@@ -1,16 +1,16 @@
 ## Affichage d'éléments multimédia
 
-### P5JS
+### p5.js
 *[Recommandé]*
 
-P5JS est la version javascript d'un outil très utilisé des artistes numériques: Processing. C'est un véritable couteau Suisse de la création web interactive. Vous pouvez gérer (simplement) de l'affichage 2D, 3D, des vidéos, du son, interagir avec le DOM de la page hôte, etc. Pour ne rien gâcher P5JS est doté d'un ensemble de [plugin](https://p5js.org/libraries/) qui permettent d'étendre encore plus ses fonctionnalités.
+p5.js est la version javascript d'un outil très utilisé des artistes numériques: Processing. C'est un véritable couteau Suisse de la création web interactive. Vous pouvez gérer (simplement) de l'affichage 2D, 3D, des vidéos, du son, interagir avec le DOM de la page hôte, etc. Pour ne rien gâcher P5JS est doté d'un ensemble de [plugin](https://p5js.org/libraries/) qui permettent d'étendre encore plus ses fonctionnalités.
 Si vous cherchez un bon point de départ pour commencer, c'est peut être la première librairie à regarder.
 
 Documentation à consulter:
-- Le site officiel de [P5JS](https://p5js.org)
-- Un manuel de [P5JS pour le webdocumentaire](https://fr.flossmanuals.net/p5js-pour-le-webdocumentaire)
-- Un [tutoriel sur P5JS](https://github.com/b2renger/Introduction_p5js) fait par Béranger Recoule (Ecole de Design Nantes Atlantique)
-- [Openprocessing](http://openprocessing.org/) une plateforme de développement collaborative (en ligne) pour P5JS. Ca peut être un outil bien pratique pour prototyper votre application web. Attention toutefois, à la fin de votre projet votre code P5JS devra être intégré dans le squelette d'application fourni sur le dépôt Github du Hyblab.
+- Le site officiel de [p5.js](https://p5js.org)
+- Un manuel de [p5.js pour le webdocumentaire](https://fr.flossmanuals.net/p5js-pour-le-webdocumentaire)
+- Un [tutoriel sur p5.js](https://github.com/b2renger/Introduction_p5js) fait par Béranger Recoule (Ecole de Design Nantes Atlantique)
+- [Openprocessing](http://openprocessing.org/) une plateforme de développement collaborative (en ligne) pour P5JS. Ca peut être un outil bien pratique pour prototyper votre application web. Attention toutefois, à la fin de votre projet votre code p5.js devra être intégré dans le squelette d'application fourni sur le dépôt Github du Hyblab.
 - Faire un [sketch responsive](http://gildasp.fr/exp/P5js-fullscreen/) avec P5JS
 - Quelques astuces pour [afficher correctement un sktech p5js sur un périphérique mobile](https://creative-coding.decontextualize.com/mobile/)
 
