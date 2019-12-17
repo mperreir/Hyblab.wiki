@@ -9,7 +9,7 @@ Documentation et tutoriels à consulter:
 
 Cette plateforme peut être étendue à l'aide de nombreux modules additionnels en utilisant un [gestionnaire de packets dédié (npm)](https://nodejsmodules.org/).
 
-**Attention**: les projet dans leur version finale seront hébergés par ouest-médialab sur un serveur nodejs dont nous ne maitrisons pas complètement la configuration. Il est donc **obligatoire** de consulter l'équipe enseignantes avant d'utiliser des modules ou outils spécifiques coté serveur (ex: modules nodejs, grunt, gulp, webpack, babel, etc.). Merci donc d'éviter d'utiliser les outils complexes coté serveur, car ceux-ci complexifie la mise en production de vos projets.  
+**Attention**: les projet dans leur version finale seront hébergés par ouest-médialab sur un serveur nodejs dont nous ne maitrisons pas complètement la configuration. Il est donc **obligatoire** de consulter l'équipe enseignantes avant d'utiliser des modules ou outils spécifiques coté serveur (ex: modules nodejs, grunt, gulp, webpack, babel, etc.). Merci donc d'éviter d'utiliser les outils complexes coté serveur, car ceux-ci ne rende pas aisée la mise en production de vos projets.  
 
 ## Base de données 
 *[Facultatif - Dépend de la taille de vos données et des manipulation a effectuer dessus]*
@@ -27,8 +27,6 @@ Documentation et outils à consulter:
 
 Il existe bien entendu de nombreux moteurs de base de données utilisables avec NodeJS : [MySQL](http://www.mysql.fr/), etc.
 Dans le cadre des projets Hyblab on ne pourra utiliser que MongoDb, MySQL ou PostgreSQL (pour faciliter l'intégration de vos applications web chez l'hébergeur de Ouest Médialab). Il est cependant impératif de nous consulter avec d'utiliser un SGBD autre que SQLite dans votre projet afin que nous puissions garantir qu'il pourra être hébergé correctement.
-
-**Attention**, si vous utilisez [Now](https://zeit.co/now#) pour le déploiement de votre application web, il n'est pas possible d'utiliser une base de données (ou il faut l'héberger autre part).
 
 ## Framework pour applications web - Express.js 
 *[Obligatoire]*
