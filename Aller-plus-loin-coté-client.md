@@ -8,6 +8,7 @@ Si vous cherchez un bon point de départ pour commencer, c'est peut être la pre
 
 Documentation à consulter:
 - Le site officiel de [p5.js](https://p5js.org)
+- Le [wiki de documentation officiel de p5.js](https://github.com/processing/p5.js/wiki) contient plein d'informations très utiles !
 - Un manuel de [p5.js pour le webdocumentaire](https://fr.flossmanuals.net/p5js-pour-le-webdocumentaire)
 - Un [tutoriel sur p5.js](https://github.com/b2renger/Introduction_p5js) fait par Béranger Recoule (Ecole de Design Nantes Atlantique)
 - [Openprocessing](http://openprocessing.org/) une plateforme de développement collaborative (en ligne) pour P5JS. Ca peut être un outil bien pratique pour prototyper votre application web. Attention toutefois, à la fin de votre projet votre code p5.js devra être intégré dans le squelette d'application fourni sur le dépôt Github du Hyblab.
