@@ -1,10 +1,9 @@
 ## Affichage d'éléments multimédia
 
 ### p5.js
-*[Recommandé]*
 
-p5.js est la version javascript d'un outil très utilisé des artistes numériques: Processing. C'est un véritable couteau Suisse de la création web interactive. Vous pouvez gérer (simplement) de l'affichage 2D, 3D, des vidéos, du son, interagir avec le DOM de la page hôte, etc. Pour ne rien gâcher P5JS est doté d'un ensemble de [plugin](https://p5js.org/libraries/) qui permettent d'étendre encore plus ses fonctionnalités.
-Si vous cherchez un bon point de départ pour commencer, c'est peut être la première librairie à regarder.
+p5.js est la version javascript d'un outil très utilisé des artistes numériques: Processing. C'est un véritable couteau Suisse de la création web interactive. Vous pouvez gérer (simplement) de l'affichage 2D, 3D, des vidéos, du son, interagir avec le DOM de la page hôte, etc. P5JS est doté d'un ensemble de [plugin](https://p5js.org/libraries/) qui permettent d'étendre encore plus ses fonctionnalités.
+A noter cependant que P5js est peut être un peu trop simple pour certains besoins, en particulier en matière d'interaction. Par contre, pour créer des mini jeux en canvas HTML5 c'est une bonne option (en utilisant son plugin p5.play).
 
 Documentation à consulter:
 - Le site officiel de [p5.js](https://p5js.org)
