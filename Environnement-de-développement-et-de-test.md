@@ -6,12 +6,12 @@ Nous regrouperons tous les projets **finalisés** sur le dépot GitHub Hyblab de
 Chaque équipe projet devra à minima se créer un compte GitHub (si ce n'est pas déjà fait). 
 
 Une fois ceci mis en place, voici la marche à suivre:
-* A partir de votre compte, effectuez un *fork* du dépot [Hyblab2020](https://github.com/mperreir/HyblabStory2020).
+* A partir de votre compte, effectuez un *fork* du dépot [Hyblab2021](https://github.com/mperreir/Hyblab2021).
 * Immédiatement  après le Fork, créez une branche dont le nom sera celui de votre projet, et qui devrait également correspondre au nom d’un des répertoires déjà présents dans le dépôt (ex: France3)
 * Choisissez cette branche comme la branche active de votre projet
 * Développez votre application web comme bon vous semble en effectuant vos commits et synchronisations avec votre Fork du projet sur GitHub. **Note importante:** il n’y a donc pour l’instant aucune interaction avec le dépôt HyblabStory2020 que nous avons créé, hormis lors du fork initial
-* Lorsque votre projet sera terminé et que vous devrez livrer votre code (et seulement à ce moment là). Allez dans votre dépôt sur le site de GitHub et effectuez un  « Pull Request » de votre branche vers la branche Master du dépôt ‘mperreir/HyblabStory2020’
-* Une fois que nous aurons accepté et intégré votre ‘Pull request’, votre code sera dans la branche ‘Master’ du dépôt ‘mperreir/HyblabStory2020’.
+* Lorsque votre projet sera terminé et que vous devrez livrer votre code (et seulement à ce moment là). Allez dans votre dépôt sur le site de GitHub et effectuez un  « Pull Request » de votre branche vers la branche Master du dépôt ‘mperreir/Hyblab2021’
+* Une fois que nous aurons accepté et intégré votre ‘Pull request’, votre code sera dans la branche ‘Master’ du dépôt ‘mperreir/Hyblab2021’.
 
 # Environnement de développement et de test
 
@@ -20,6 +20,6 @@ Depuis l'année dernière, nous disposons d'un serveur de test vous permettant d
 Pour le développement, nous conseillons le développement en local (chacun synchronise son code via GitHub) avec un envoi régulier de votre projet sur le serveur de développement Hyblab.
 
 ## Serveur de développement Hyblab
-*[Solution obligatoire à partir de 2018]*
+*[Solution obligatoire depuis 2018]*
 
 Pour des raisons de confidentialité (adresse du serveur, mots de passe initiaux, etc. le guide d'utilisation de ce serveur est disponible uniquement sur Madoc), mais la solution mise en place est basée sur [PM2](http://pm2.keymetrics.io), un gestionnaire de processus nodejs qui permet de manager simplement des applications nodejs sur un serveur et de gérer leur état (démarrées, arrêtées, etc.)
