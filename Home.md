@@ -16,4 +16,4 @@ Vous pouvez également consulter:
         * HTML + CSS + Javascript
         * Bootstrap pour rendre le site responsive
         * [JQuery](http://jquery.com/) parce que bootstrap en a besoin...
-        * [D3js](http://d3js.org/) pour créer la data-visualisation
+        * [D3js](http://d3js.org/) pour une partie de l'affichage
