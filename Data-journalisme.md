@@ -105,16 +105,25 @@ Pour les données en France, l'[IGN](http://professionnels.ign.fr/catalogue) est
 
 On trouve également quelques site avec des données déjà au format GeoJSON. [Ici](https://github.com/gregoiredavid/france-geojson) on pourra récupérer les région, département, et communes.
 
+Une autre source de données très importante est [OpenStreetMap](https://www.openstreetmap.fr). A la fois pour ses cartes mais aussi pour ses points l'intérêt et surtout pour son [API](https://wiki.openstreetmap.org/wiki/Overpass_API) permettant de requêter et récupérer de nombreuses données. Notez également que le [Wiki](https://wiki.openstreetmap.org/wiki/Main_Page) d'Openstreetmap est une mine d'informations concernant les données pouvant être manipulées et récupérées (en particulier via l'API). Voir également la section outils ci-dessous pour plus d'outils liés à cette base de données.
+
 Attention au poids de ces données géographique qui peut vite devenir important. Il faudra alors ruser pour [réduire la taille](http://makina-corpus.com/blog/metier/2014/reduire-le-poids-dun-geojson) de ces données.
 
 Attention également au piège des différents référentiels et méthodes de projection (Lambert93, WGS84, etc.). Allez jeter un petit coup d’œil [ici](http://fr.wikipedia.org/wiki/Syst%C3%A8me_de_coordonn%C3%A9es_%28cartographie%29) pour en savoir plus. Notez également qu'il existe des outils de [conversion de données géographiques](http://ogre.adc4gis.com/).
 
 
-#### Quels outils utiliser pour la cartographie ?
+#### Quels outils à utiliser pour la cartographie ?
 
 Ce sont principalement des librairies Javascript. Ces outils travaillent généralement avec des services de cartographie en ligne ([google maps](https://developers.google.com/maps/), [open street maps](http://openstreetmap.fr/outils), etc.) et des données externes fournies au format [GeoJSON](http://geojson.org/).
 - [D3js](http://d3js.org/) est une libraire de visualisation de données qui a déjà été évoquée dans la partie dédiée aux librairies Javascript conseillées. D3 possède un ensemble d'outils pour [afficher / manipuler](https://github.com/mbostock/d3/wiki/Geo-Paths) des données géométrique en prenant en compte la bonne méthode de [projection](https://github.com/mbostock/d3/wiki/Geo-Projections).
 - [Leafletjs](http://leafletjs.com/) permet de créer / manipuler des cartes et est particulièrement optimisé pour les mobiles.
 - [Openlayers](http://openlayers.org/) est également une libraire javascript de création / manipulation de cartes.
 - [JVectormap](http://jvectormap.com) permet une manipulation très simple des cartes en SVG + javascript et fournit un bon nombre de fonds de carte pour le monde, les pays, les départements français, etc.
+- [Mapbox](https://www.mapbox.com) permet d'afficher des cartes et bien plus encore. C'est un produit commercial, mais il fournit un free-tier généreux et ne demande pas de carte bleue à l'inscription :-).
 - Vous trouverez également [ici](http://techslides.com/50-javascript-libraries-and-plugins-for-maps) une liste de nombreux outils javascript dédiés à la cartographie.
+
+On trouve également des outils intéressant permettant d'explorer les données Openstreetmap et construire des requêtes à utiliser avec son API:
+- [Overpass turbo](https://overpass-turbo.eu) et sa [documentation](https://wiki.openstreetmap.org/wiki/Overpass_turbo)
+- [Here](https://developer.here.com) permet de calculer des itinéraire et bien plus
+- [Openrouteservice](https://openrouteservice.org) permet de calculer des isochrones (points situés à un certain temps de déplacement d'un autre) et des itinéraires
+- [Query-overpass](https://www.npmjs.com/package/query-overpass) une API Openstreetmap pour nodejs.
