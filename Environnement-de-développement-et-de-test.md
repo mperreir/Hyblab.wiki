@@ -13,6 +13,9 @@ Une fois ceci mis en place, voici la marche à suivre:
 * Lorsque votre projet sera terminé et que vous devrez livrer votre code (et seulement à ce moment là). Allez dans votre dépôt sur le site de GitHub et effectuez un  « Pull Request » de votre branche vers la branche Master du dépôt ‘mperreir/Hyblab2024’
 * Une fois que nous aurons accepté et intégré votre ‘Pull request’, votre code sera dans la branche ‘Master’ du dépôt ‘mperreir/Hyblab2024’.
 
+> [!Important]
+> Ne modifiez **QUE** le dossier qui concerne votre projet (ex: `Hyblab2024/mon_nom_de_groupe`) et ne supprimez pas les dossiers des autres groupes / équipes. Si vous les supprimez cela posera à la fois des problèmes pour lancer votre projet (puisque vous devez le lancer avec un `npm start` à la racine des projet et que celui-ci lance tous les projets) et lors de l'intégration de tous vos « Pull Request » dans le dépôt commun (en supprimant potentiellement les projets des autres...).
+
 # Environnement de développement et de test
 
 Depuis quelques années, nous disposons d'un serveur de test vous permettant de publier votre projet nodejs et de l'héberger pour pouvoir facilement partager avec tous l'état d'avancement de votre site web. Les seul outils nécessaire seront votre dépot github et npm.
