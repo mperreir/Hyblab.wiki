@@ -6,12 +6,12 @@ Nous regrouperons tous les projets **finalisés** sur le dépot GitHub Hyblab de
 Chaque équipe projet devra à minima se créer un compte GitHub (si ce n'est pas déjà fait). 
 
 Une fois ceci mis en place, voici la marche à suivre:
-* A partir de votre compte, effectuez un *fork* du dépot [Hyblab2023](https://github.com/mperreir/Hyblab2023).
+* A partir de votre compte, effectuez un *fork* du dépot [Hyblab2024](https://github.com/mperreir/Hyblab2024).
 * Immédiatement  après le Fork, créez une branche dont le nom sera celui de votre projet, et qui devrait également correspondre au nom d’un des répertoires déjà présents dans le dépôt (ex: OuestFrance)
 * Choisissez cette branche comme la branche active de votre projet
-* Développez votre application web comme bon vous semble en effectuant vos commits et synchronisations avec votre Fork du projet sur GitHub. **Note importante:** il n’y a donc pour l’instant aucune interaction avec le dépôt Hyblab2023 que nous avons créé, hormis lors du fork initial
-* Lorsque votre projet sera terminé et que vous devrez livrer votre code (et seulement à ce moment là). Allez dans votre dépôt sur le site de GitHub et effectuez un  « Pull Request » de votre branche vers la branche Master du dépôt ‘mperreir/Hyblab2023’
-* Une fois que nous aurons accepté et intégré votre ‘Pull request’, votre code sera dans la branche ‘Master’ du dépôt ‘mperreir/Hyblab2023’.
+* Développez votre application web comme bon vous semble en effectuant vos commits et synchronisations avec votre Fork du projet sur GitHub. **Note importante:** il n’y a donc pour l’instant aucune interaction avec le dépôt Hyblab2024 que nous avons créé, hormis lors du fork initial
+* Lorsque votre projet sera terminé et que vous devrez livrer votre code (et seulement à ce moment là). Allez dans votre dépôt sur le site de GitHub et effectuez un  « Pull Request » de votre branche vers la branche Master du dépôt ‘mperreir/Hyblab2024’
+* Une fois que nous aurons accepté et intégré votre ‘Pull request’, votre code sera dans la branche ‘Master’ du dépôt ‘mperreir/Hyblab2024’.
 
 # Environnement de développement et de test
 
